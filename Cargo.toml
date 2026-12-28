@@ -15,7 +15,7 @@ license = "MIT OR Apache-2.0"
 
 [workspace.dependencies]
 # Async runtime
-tokio = { version = "1.54.1", features = ["full"] }
+tokio = { version = "1.55.1", features = ["full"] }
 tokio-util = { version = "0.7.20", features = ["rt"] }
 
 # Telegram (pulls axum transitively via the `webhooks-axum` feature)
@@ -42,7 +42,7 @@ sqlx = { version = "0.8", default-features = false, features = [
 ] }
 
 # Time
-chrono = { version = "0.4.45", features = ["serde"] }
+chrono = { version = "0.4.46", features = ["serde"] }
 chrono-tz = { version = "0.10.4", features = ["serde"] }
 
 # Parser
@@ -53,16 +53,16 @@ strsim = "0.11.1"
 rrule = "0.14"
 
 # Logging
-tracing = "0.1.44"
-tracing-subscriber = { version = "0.3.23", features = ["env-filter"] }
+tracing = "0.1.45"
+tracing-subscriber = { version = "0.3.24", features = ["env-filter"] }
 
 # Errors
-thiserror = "2.0.21"
+thiserror = "2.0.26"
 anyhow = "1.0.105"
 
 # Serde (used by core for enum derives + chrono/chrono-tz feature flags)
-serde = { version = "1.0.229", features = ["derive"] }
-serde_json = "1.0.154"
+serde = { version = "1.0.230", features = ["derive"] }
+serde_json = "1.0.157"
 
 # Misc
 dotenvy = "0.15.7"
