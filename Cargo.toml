@@ -57,7 +57,7 @@ tracing = "0.1.45"
 tracing-subscriber = { version = "0.3.24", features = ["env-filter"] }
 
 # Errors
-thiserror = "2.0.26"
+thiserror = "2.0.27"
 anyhow = "1.0.105"
 
 # Serde (used by core for enum derives + chrono/chrono-tz feature flags)
